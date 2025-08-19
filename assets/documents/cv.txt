@@ -1,0 +1,105 @@
+Tuan (Alan) Le
+tuanle@iastate.edu  |  (+1) 765 712 2021 | github.com/AlanLeAI
+
+RESEARCH INTEREST
+Trustworthy and Secure AI, Natural Language Processing, Multi-modal Foundation Models, Large Language Models, Computer Vision, Federated Machine Learning. 
+EDUCATION
+Iowa State University                                                                                                                                                      Aug 2024 – May 2026
+Master of Science in Computer Science	                                                                                                                                                 Ames, IA
+Overall GPA: 4.00/4.00
+
+DePauw University	          			                                                                                                  Aug 2020 – May 2024
+Bachelor of Arts in Computer Science and Mathematics (Double Majors)                                                                                    Greencastle, IN
+Overall GPA: 3.85/4.00 | Mathematics GPA: 4.00/4.00 | Computer Science GPA: 3.97/4.00
+Coursework:  
+AI/ML: Machine Learning, Deep Learning, Natural Language Processing, Artificial Intelligence, Computational Perception, Robotics and Computer Vision, Data Mining 
+Systems/Algorithms: Database and File Systems, Data Structures and Algorithms, Graphics, Object-Oriented Programming Mathematics: Statistical Modeling, Linear Algebra, Real Analysis, Calculus III, Ordinary Differential Equation
+
+PUBLICATIONS
+1.	Tuan Le, Risal Shefin, Debashis Gupta, Thai Le and Sarra Alqahtani. Verification-Guided Falsification for Safe RL via Explainable Abstraction and Risk-Aware Exploration. European Conference on Artificial Intelligence (ECAI 2025). (Submitted). Arxiv
+2.	Tuan Anh Le, Shana Moothedath. Byzantine Resilient Federated Multi-Task Representation Learning. IEEE Global Communications Conference 2025. (Submitted). Arxiv
+3.	Jiabin Lin, Shana Moothedath, Tuan Anh Le. Provably federated active multi-task representation learning. IEEE Transactions on Signal Processing 2025. (Submitted). 
+4.	Tran Hieu*, Tuan Le*, Anh Do, Tram Vu, Steven Bogaerts, and Brian Howard. Emotion-aware music recommendation. In Proceedings of the AAAI Conference on Artificial Intelligence, vol. 37, no. 13, pp. 16087-16095. 2023. PDF
+5.	Thieu Ngoc Vo, Phong Xuan Nguyen, Nghia Trung Huynh, Binh Cong Phan, Tuan Anh Le, inventors; FPT USA Corp, assignee. Group-equivariant convolutional neural networks for 3D point clouds. United States Patent US 11,295,170. 2022 April 5. PDF
+
+RESEARCH EXPERIENCE
+Indiana University					                                                                                             Bloomington, IN
+Research Intern to Prof. Thai Le and Prof. Sarra Alqahtani                                                                                         01/2025 – 05/2025
+●	Led research on a novel framework for RL safety assurance, combining local and global policy explanations into a unified directed graph abstraction to enable interpretable and structured safety analysis.
+●	Applied formal verification with the Storm model checker on the abstracted policy graph and integrated a risk- and uncertainty-guided falsification strategy to explore high-risk or underrepresented states.
+●	Developed an ensemble of deep neural network encoders, trained via contrastive learning, to guide the agent toward high-risk and uncertain regions to uncover violations missed by abstraction.
+●	Achieved 30% more safety violation detections than baseline methods across three high-stakes domains: Navigation2, Maze (CMDB Mujoco), and a simulated insulin dosing task for Type 1 Diabetes.
+
+Iowa State University					                                                                                                           Ames, IA
+Research Assistant to Prof. Mengdi Huai                                                                                                                         02/2025 – 05/2025
+●	Researched and implemented approximate unlearning methods to reduce toxicity in large language models by removing memorized toxic data subsets, achieving 15% reduction in toxicity metrics.
+●	Fine‑tuned multiple LLMs using toxic prompt templates and datasets and evaluated their toxicity reduction post‑unlearning, proving improved ethical model behavior.
+
+
+
+Research Assistant to Prof. Shana Moothedath                                                                                                             08/2024 – 12/2024
+●	Developed a fast and sample-efficient approach for multi-task active learning when the amount of data from source tasks and target tasks is limited.
+●	Proposed an adaptive sampling-based alternating projected gradient descent (GD) and minimization algorithm that iteratively estimates the relevance of each source task to the target task.
+●	Evaluated proposed algorithms on Corrupted MNIST datasets, achieving over 12% greater efficiency compared to baseline multi-task learning approaches.
+
+
+DePauw University					                                                                                               Greencastle, IN
+Research Assistant to Prof. Steven Bogaerts and Prof. Brian Howard                                                                      03/2022 – 08/2022
+●	Developed an emotion recognition system using Dynamic Routing for Vision Transformer and Convolutional Neural Networks to recommend music based on human facial expression.
+●	Achieved a 9.7% improvement in the performance of the emotion recognition system on the AffectNet dataset, enhancing model accuracy across diverse facial orientations.
+●	Integrated the emotion recognition system into a music recommendation platform, demonstrating practical application of AI in enhancing user experience through personalized content suggestions.
+
+FPT Software Company                                                                                                                                                       Richardson, TX
+Research Intern to Dr. Thieu Ngoc Vo                                                                                                                              04/2021 – 08/2022
+•	Designed and developed a group equivariant version of the PointNet-like Multi-Layer Perceptron for the 3D point cloud objects, contributing to theoretical proving its efficacy as a group-equivariant universal approximator.
+•	Implemented the innovative G-PointConv group equivariant Convolutional Neural Network, achieving state-of-the-art performance in 3D point cloud classification tasks (91.77% on the original ModelNet40 dataset; 91.21% on random rotated datasets.
+
+TEACHING EXPERIENCE
+Iowa State University					                                                                                                           Ames, IA
+Graduate Teaching Assistant                                                                                                                                              02/2025 – 05/2025
+•	Assisted in teaching COMS 127 Introduction to Programming, supporting over 50 students in mastering foundational concepts including data structures, algorithms, and object-oriented programming.
+•	Supervised and guided students during weekly lab sessions, clarifying homework and project requirements, and helping students debug and improve their code.
+•	Contributed to grading and assessment by evaluating lab submissions, assignments, and exams, ensuring consistent feedback and reinforcing key programming concepts.
+
+DePauw University					                                                                                               Greencastle, IN
+Teaching Assistant                                                                                                                                                                03/2022 – 08/2022
+•	Offered personalized tutoring for Calculus I and II to a class of 20 students, significantly improving comprehension and performance, especially for ESL and underrepresented students.
+•	Collaborated with professors to understand their teaching methods and enhance the ability to provide tailored assistance.
+•	Held total 40+ hours of office hours to grade makeup quizzes, assist with homework and assignments, and explain lecture notes.
+
+WORK EXPERIENCE
+Zotec Partners Inc                                                                                                                                                                       Carmel, IN
+AI Engineer Intern                                                                                                                                                                 06/2025 – 08/2025
+•	Designed and deployed an AI Agent using AWS Bedrock and Claude LLMs to autonomously interpret and optimize SQL queries over Zotec’s enterprise database, automating 25% of the Database Administration team routine tasks.
+•	Engineered a scalable context-retrieval RAG (Retrieval-Augmented Generation) system by indexing over 2000+ enterprise database tables using AWS S3 and OpenSearch vector database, enabling semantic search and schema-aware query generation.  
+•	Built a complete workflow from SQL alert detection to validation and formatting, using AWS Lambda, Bedrock and the Slack API, enabling the AI agent to send real-time alerts directly via Slack.
+
+Data Science Intern                                                                                                                                                                06/2023 - 08/2023
+•	Analyze 3,000,000 customer calls by extracting data from various database tables, then utilized Python scripts and Microsoft SQL Server to create dashboards, uncovering critical insights for call center optimization. 
+•	Developed machine learning models to forecast customer call volumes, achieving an accuracy rate of 93.11% using XGBoost and CatBoost on AWS SageMaker. Deployed the machine learning models on AWS Lambda.
+•	Optimized outreach strategies, significantly improving resource allocation and customer engagement by 7%.
+
+ACADEMIC ACHIEVEMENTS 
+1st Prize, NanoGiants Data Analytics Global Hackathon
+Competed with 200 people from 30+ nations to build user-centric apps and get AI-driven feedback insights. Fine-tuned LinkedIn DeText deep learning model to build a tool for user-centric mobile apps to analyze customer satisfaction & produce insights based on customer’s feedback. GitHub
+
+Consolation Prize for the Vietnam National Mathematics Olympic (VMO), 2017
+One of seven highly selected students chosen to represent Ho Chi Minh City, Vietnam, in the national-level competition. Demonstrated exceptional problem-solving skills and mathematical proficiency.
+
+Deeplearning.AI Natural Language Processing Specialization
+Completed four advanced courses on Coursera covering Natural Language Processing with Classification and Vector Spaces, Natural Language Processing with Probabilistic Models, Natural Language Processing with Sequence Models, and Natural Language Processing with Attention Models. Certificate
+
+Robert J. Thomas Outstanding Computer Science Senior Award
+Highest honor for Computer Science students at DePauw University, awarded to the top student among approximately 100 CS majors, based on academic excellence and research contributions.
+Dean’s List (all semesters)
+
+Presidential Scholarship & Merit Award
+
+Eugene C. Pulliam Senior Scholarship
+A highly competitive, merit-based scholarship awarded to top-performing senior students at DePauw University, recognizing exceptional academic achievement and leadership.
+
+SKILLS
+Programming: Python, C++, Java, MATLAB, R, Bash, Git
+Cloud Services: AWS EC2, S3, IAM, Bedrock, Azure, GCP
+Machine Learning and Artificial Intelligence: TensorFlow, Keras, Pytorch, Langchain, Scikit-Learn, OpenCV, SpaCy, NLTK, Hugging Face
+Operating Systems: Linux, OS

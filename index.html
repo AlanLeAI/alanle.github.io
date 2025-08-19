@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+
+	<head>
+
+		<!-- Meta tags -->
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta http-equiv="X-UA-Compatible" content="ie=edge">
+		<meta name="description" content="Tuan (Alan) Le's website, biography, education, research experience and published papers."/>
+		<meta name="keywords" content="tuanle, alanle, Tuan Le, tuan le ai, tuan le github, tuan le iowa state, tuan le cv, tuan le portfolio, alan le ai"/>
+		
+		<meta name="author" content="Tuan (Alan) Le" />
+		<meta name="copyright" content="Work protected by copyright; no distribution without permission." />
+				<!-- Title + Icon -->
+		<title>Tuan (Alan) Le</title>
+		<link rel="icon" type="image/x-icon" href="assets/documents/imgs/alan.jpeg">
+
+		<!-- Improve SEO -->
+		<meta name="robots" content="index,follow" />
+
+		<!-- Styles -->
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-0evHe/X+R7YkIZDRvuzKMRqM+OrBnVFBL6DOitfPri4tjfHxaWutUpFmBp4vmVor" crossorigin="anonymous">
+		<link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v6.2.1/css/all.css">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css">
+		<link rel="stylesheet" href="https://cdn.rawgit.com/jpswalsh/academicons/master/css/academicons.min.css">
+		<link rel="stylesheet" href="assets/css/main.css">
+
+	</head>
+
+	<!-- Google tag (gtag.js) & Google Analytics -->
+	<script>
+        fetch('./assets/js/config.json')
+            .then(response => response.json())
+            .then(config => {
+                const scriptTag = document.createElement('script');
+                scriptTag.async = true;
+                scriptTag.src = `https://www.googletagmanager.com/gtag/js?id=${config.googleAnalyticsMeasurementId}`;
+                document.head.appendChild(scriptTag);
+
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){dataLayer.push(arguments);}
+                gtag('js', new Date());
+
+                gtag('config', config.googleAnalyticsMeasurementId);
+            })
+            .catch(error => console.error('Error loading the configuration:', error));
+    </script>
+
+	<body>
+
+		<!-- Bottom rounded button -->		<div class="options-button" id="options-toggler"><i class="fa-light fa-arrows-repeat"></i></div>
+		<div class="options-button" id="theme"><i class="fa-duotone fa-lightbulb"></i></div>
+
+
+		<!-- Navbar  -->
+		<nav id="top-nav" class="navbar navbar-expand-md navbar-light bg-light flex-md-nowrap flex-wrap">
+			<div class="container justify-content-center">
+				<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsingNavbar3">
+					<span class="navbar-toggler-icon"></span>
+				</button>				<div class="navbar-collapse collapse flex-grow-1 justify-content-center" id="collapsingNavbar3">
+					<ul class="navbar-nav mx-auto" id="navbarList">
+						<li class="nav-item">
+							<a class="nav-link active" id="aboutme" href="#">About Me</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" id="education" href="#">Education</a>
+						</li>						<li class="nav-item">
+							<a class="nav-link" id="publications" href="#">Publications</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" id="academic" href="#">Teaching</a>
+						</li>						<li class="nav-item">
+							<a class="nav-link" id="projects" href="#">Personal Projects</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" id="experience" href="#">Experience</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</nav>
+
+		<div class="container" id="main-content">
+			<div class="row content" id="section-content">				<!-- Tuan (Alan) Le profile and contact info -->
+				<div id="leftPanel" class="col-md-3">
+					<div class="row mb-3">
+						<div class="col">
+							<img src="assets/documents/imgs/alan.jpeg" class="rounded me-auto d-block img-fluid profilepicture" alt="Tuan (Alan) Le profile picture">
+						</div>
+					</div>
+
+					<h3 class="mb-2">Tuan (Alan) Le</h3>
+
+					<p class="mb-4">
+						<span class="t-secondary">M.S. Computer Science Student at Iowa State University</span>.
+					</p>
+					
+					<div class="row mb-2">
+						<div class="col-1">
+							<i class="fal fa-map-marker-alt" aria-hidden="true"></i>
+						</div>
+
+						<div class="col-10">
+							Ames Area
+							<br/>
+							Iowa, United States
+						</div>
+					</div>
+
+					<div class="row mb-2">
+						<div class="col-1">
+							<i class="fa-regular fa-envelope" aria-hidden="true"></i>
+						</div>
+
+						<div class="col-10">
+							<a href="mailto:tuanle@iastate.edu" class="link-dark">tuanle@iastate.edu</a>
+						</div>
+					</div>
+
+					<div class="row mb-2">
+						<div class="col-1">
+							<i class="fa-solid fa-phone" aria-hidden="true"></i>
+						</div>
+
+						<div class="col-10">
+							<a href="tel:+17657122021" class="link-dark">(+1) 765 712 2021</a>
+						</div>
+					</div>
+
+					<div class="row mb-2">
+						<div class="col-1">
+							<i class="fab fa-github" aria-hidden="true"></i>
+						</div>
+
+						<div class="col-10">
+							<a href="https://github.com/AlanLeAI" class="link-dark" target="_blank">GitHub</a>
+						</div>
+					</div>
+				</div>				
+				<!-- About Me -->
+
+				<div class="col-md-8 offset-md-1 mb-5 active" id="aboutmeContent">
+					<div class="container">
+						<div class="row">
+							<p class="mt-2 justify">
+								I am a Master's student in Computer Science at Iowa State University. I previously earned a double major in Computer Science and Mathematics from DePauw University with honors. My research interests are trustworthy and secure AI, natural language processing, multi-modal foundation models, large language models, computer vision, and federated machine learning.
+							</p>
+							
+							<h4 id="researchinterestsH4" class="mt-2">Research Interests</h4>
+
+							<p class="mt-1">
+								Trustworthy and Secure AI, Natural Language Processing, Multi-modal Foundation Models, Large Language Models, Computer Vision, Federated Machine Learning.
+							</p>
+
+							<h4 id="honors-and-awards" class="mt-2">Honors and Awards</h4>
+							<ul class="mt-1">
+
+								<li class="abme-honors-bullet">
+									<strong>🥇 1st Prize, NanoGiants Data Analytics Global Hackathon</strong>, competed with 200 people from 30+ nations to build user-centric apps and get AI-driven feedback insights
+									[<a href="https://github.com/AlanLeAI/DeText-TextClassification" class="link-dark" target="_blank">GitHub</a>]
+								</li>
+
+								<li class="abme-honors-bullet mt-2">
+									<strong>Robert J. Thomas Outstanding Computer Science Senior Award</strong>, highest honor for Computer Science students at DePauw University
+									- 2024
+								</li>
+
+								<li class="abme-honors-bullet mt-2">
+									<strong>Eugene C. Pulliam Senior Scholarship</strong>, a highly competitive, merit-based scholarship awarded to top-performing senior students at DePauw University
+									- 2024
+								</li>
+
+								<li class="abme-honors-bullet mt-2">
+									<strong>Presidential Scholarship & Merit Award</strong>, DePauw University
+									- 2020-2024
+								</li>
+
+								<li class="abme-honors-bullet mt-2">
+									<strong>DePauw Dean's List</strong> (all semesters)
+									- 2020-2024
+								</li>
+
+								<li class="abme-honors-bullet mt-2">
+									<strong>Deeplearning.AI Natural Language Processing Specialization</strong>, completed four advanced courses on Coursera covering Natural Language Processing
+									[<a href="https://www.coursera.org/account/accomplishments/specialization/M3ZKV2EJC6F7" class="link-dark" target="_blank">Certificate</a>]
+								</li>
+
+								<li class="abme-honors-bullet mt-2">
+									<strong>Deeplearning.AI Deep Learning Specialization</strong>, completed five advanced courses on Coursera covering COmputer Vision and Natural Language Processing
+									[<a href="https://www.coursera.org/account/accomplishments/specialization/MHRA3CTMJB3Y" class="link-dark" target="_blank">Certificate</a>]
+								</li>
+
+							</ul>
+
+							<h4 id="skillsH4" class="mt-2">Skills</h4>
+
+							<div class="container">
+								<div class="row mt-3">
+									<div class="col-md-12">
+										<p class="mt-1">
+											Programming: Python, C++, Java, MATLAB, R, Bash, Git<br/>
+											Cloud Services: AWS EC2, S3, IAM, Bedrock, Azure, GCP<br/>
+											Machine Learning and Artificial Intelligence: TensorFlow, Keras, PyTorch, Langchain, Scikit-Learn, OpenCV, SpaCy, NLTK, Hugging Face<br/>
+											Operating Systems: Linux, OS
+										</p>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>				<!-- Education -->
+				<div class="col-md-8 offset-md-1 mb-5" id="educationContent">
+					<div class="container">						<div class="row mt-2">
+							<h2>Iowa State University</h2>
+							<div class="d-flex justify-content-between align-items-baseline">
+								<h5>Master of Science in Computer Science</h5>
+								<span class="trnsf-thin">Aug 2024 - May 2026</span>
+							</div>
+							<div class="trnsf-thin mt-1">GPA: 4.00/4.00</div>							
+							<p class="mt-2 justify">
+								<strong>Coursework:</strong> Machine Learning, Deep Learning, Natural Language Processing, Artificial Intelligence, Computational Perception, Robotics and Computer Vision
+							</p>
+						</div>						<div class="row mt-4">
+							<h2>DePauw University</h2>
+							<div class="d-flex justify-content-between align-items-baseline">
+								<h5>Bachelor of Arts in Computer Science and Mathematics (Double Majors)</h5>
+								<span class="trnsf-thin">Aug 2020 - May 2024</span>
+							</div>
+							<div class="trnsf-thin mt-1">
+								Overall GPA: 3.85/4.00 | Mathematics GPA: 4.00/4.00 | Computer Science GPA: 3.97/4.00
+							</div>												<p class="mt-2">
+								<strong>Computer Science Coursework:</strong> Data Mining, Database and File Systems, Data Structures and Algorithms, Graphics, Object-Oriented Programming.
+							</p>
+							<p class="mt-1">
+								<strong>Mathematics Coursework:</strong> Statistical Modeling, Linear Algebra, Real Analysis, Calculus III, Ordinary Differential Equation.
+							</p>
+						</div>
+					</div>
+				</div>
+
+
+				<!-- Publications -->
+				<div class="col-md-8 offset-md-1 mb-5" id="publicationsContent">
+					<div class="container">						<!-- Each new year -->
+						<div class="row mt-3">
+							<h2 class="pub-year-h2">2025</h2>							<!-- Each new publication inside the given year -->
+							<div class="pub-block">
+								<!-- Title -->
+								<div class="lucida-console h5">Verification-Guided Falsification for Safe RL via Explainable Abstraction and Risk-Aware Exploration</div>
+								<!-- Authors -->
+								<div class="pub-authors mt-1"><span class="pub-author">Tuan Le</span>, Risal Shefin, Debashis Gupta, Thai Le, Sarra Alqahtani</div>
+								<!-- Place -->
+								<div class="pub-congress">European Conference on Artificial Intelligence (ECAI 2025). (Submitted)</div>
+								<!-- Links -->
+								<div class="mt-1">
+									<span> <i class="far fa-file-pdf"></i> <a href="https://arxiv.org/abs/2506.03469" target="_blank" class="link-dark ">Arxiv</a> </span>
+								</div>
+							</div>							<div class="pub-block mt-4">
+								<div class="lucida-console h5">Byzantine Resilient Federated Multi-Task Representation Learning</div>
+								<div class="pub-authors mt-1"><span class="pub-author">Tuan Anh Le</span>, Shana Moothedath</div>
+								<div class="pub-congress">IEEE Global Communications Conference 2025. (Submitted)</div>
+								<div class="mt-1">
+									<span> <i class="far fa-file-pdf"></i> <a href="https://arxiv.org/abs/2503.19209" target="_blank" class="link-dark ">Arxiv</a> </span>
+								</div>
+							</div>							<div class="pub-block mt-4">
+								<div class="lucida-console h5">Provably federated active multi-task representation learning</div>
+								<div class="pub-authors mt-1">Jiabin Lin, Shana Moothedath, <span class="pub-author">Tuan Anh Le</span></div>
+								<div class="pub-congress">IEEE Transactions on Signal Processing 2025. (Submitted)</div>
+								<div class="mt-1">
+									<span> <i class="far fa-file-pdf"></i> <a href="https://openreview.net/forum?id=jYJq2gQb7J" target="_blank" class="link-dark ">OpenReview</a> </span>
+								</div>
+							</div>
+						</div>
+
+						<div class="row mt-3">
+							<h2 class="pub-year-h2">2023</h2>							<div class="pub-block">
+								<div class="lucida-console h5">Emotion-aware music recommendation</div>
+								<div class="pub-authors mt-1">Tran Hieu*, <span class="pub-author">Tuan Le*</span>, Anh Do, Tram Vu, Steven Bogaerts, Brian Howard</div>
+								<div class="pub-congress">In Proceedings of the AAAI Conference on Artificial Intelligence, vol. 37, no. 13, pp. 16087-16095. 2023</div>
+								<div class="mt-1">
+									<span> <i class="far fa-file-pdf"></i> <a href="https://ojs.aaai.org/index.php/AAAI/article/view/26911" target="_blank" class="link-dark ">AAAI</a> </span>
+									<span class="pub-force-margin-left"> <i class="fas fa-quote-left"></i> <a href="#" id="citation" class="link-dark">BibTeX</a> </span>
+								</div>
+								<div class="d-none">
+@article{2023emotionmusic,
+	author = {Hieu, Tran and Le, Tuan and Do, Anh and Vu, Tram and Bogaerts, Steven and Howard, Brian},
+	year = {2023},
+	title = {Emotion-aware music recommendation},
+	journal = {Proceedings of the AAAI Conference on Artificial Intelligence},
+	volume = {37},
+	number = {13},
+	pages = {16087--16095}
+}</div>
+							</div>
+						</div>
+
+						<div class="row mt-3">
+							<h2 class="pub-year-h2">2022</h2>							<div class="pub-block">
+								<div class="lucida-console h5">Group-equivariant convolutional neural networks for 3D point clouds</div>
+								<div class="pub-authors mt-1">Thieu Ngoc Vo, Phong Xuan Nguyen, Nghia Trung Huynh, Binh Cong Phan, <span class="pub-author">Tuan Anh Le</span> (inventors)</div>
+								<div class="pub-congress">United States Patent US 11,295,170. FPT USA Corp, assignee. 2022 April 5</div>
+								<div class="mt-1">
+									<span> <i class="far fa-file-pdf"></i> <a href="https://patents.google.com/patent/US11295170B1/en" target="_blank" class="link-dark ">Patent</a> </span>
+									<span class="pub-force-margin-left"> <i class="fas fa-quote-left"></i> <a href="#" id="citation" class="link-dark">BibTeX</a> </span>
+								</div>
+								<div class="d-none">
+@misc{2022patent3dpoint,
+	title = {Group-equivariant convolutional neural networks for 3D point clouds},
+	author = {Vo, Thieu Ngoc and Nguyen, Phong Xuan and Huynh, Nghia Trung and Phan, Binh Cong and Le, Tuan Anh},
+	year = {2022},
+	month = {April},
+	note = {US Patent 11,295,170},
+	assignee = {FPT USA Corp}
+}</div>
+							</div>
+						</div>
+					</div>				</div>				<!-- Academic / Teaching -->
+				<div class="col-md-8 offset-md-1 mb-5" id="academicContent">
+					<div class="container">						<!-- Each new year -->
+						<div class="row mt-2">
+							<!-- Year -->
+							<h2 class="academic-year-h2">2025</h2>
+
+							<!-- Each subject -->
+							<div class="academic-block mt-4">
+								<!-- University and Location -->
+								<div class="d-flex justify-content-between align-items-baseline">
+									<h5 class="academic-name">Iowa State University</h5>
+									<span class="trnsf-thin">Ames, IA</span>
+								</div>
+								<!-- Title and Date -->
+								<div class="d-flex justify-content-between align-items-baseline mt-1">
+									<div class="lucida-console h6">Graduate Teaching Assistant</div>
+									<span class="trnsf-thin">February 2025 - May 2025</span>
+								</div>
+								<!-- Description -->
+								<div class="mt-2">
+									<ul>
+										<li>Assisted in teaching COMS 127 Introduction to Programming, supporting over 50 students in mastering foundational concepts including data structures, algorithms, and object-oriented programming.</li>
+										<li>Supervised and guided students during weekly lab sessions, clarifying homework and project requirements, and helping students debug and improve their code.</li>
+										<li>Contributed to grading and assessment by evaluating lab submissions, assignments, and exams, ensuring consistent feedback and reinforcing key programming concepts.</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+
+						<div class="row mt-4">
+							<h2 class="academic-year-h2">2022</h2>
+
+							<div class="academic-block">
+								<!-- University and Location -->
+								<div class="d-flex justify-content-between align-items-baseline">
+									<h5 class="academic-name">DePauw University</h5>
+									<span class="trnsf-thin">Greencastle, IN</span>
+								</div>
+								<!-- Title and Date -->
+								<div class="d-flex justify-content-between align-items-baseline mt-1">
+									<div class="lucida-console h6">Teaching Assistant</div>
+									<span class="trnsf-thin">March 2022 - August 2022</span>
+								</div>
+								<!-- Description -->
+								<div class="mt-2">
+									<ul>
+										<li>Offered personalized tutoring for Calculus I and II to a class of 20 students, significantly improving comprehension and performance, especially for ESL and underrepresented students.</li>
+										<li>Collaborated with professors to understand their teaching methods and enhance the ability to provide tailored assistance.</li>
+										<li>Held total 40+ hours of office hours to grade makeup quizzes, assist with homework and assignments, and explain lecture notes.</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+					</div>				</div>				<!-- Experience -->
+				<div class="col-md-8 offset-md-1" id="experienceContent">
+					<div class="container">						<!-- Research Experience -->
+						<div class="row mt-2">
+							<h2 class="academic-year-h2">Research Experience</h2>
+
+							<!-- Indiana University -->
+							<div class="academic-block mt-4">
+								<!-- University and Location -->
+								<div class="d-flex justify-content-between align-items-baseline">
+									<h5 class="academic-name">Indiana University</h5>
+									<span class="trnsf-thin">Bloomington, IN</span>
+								</div>
+								<!-- Title and Date -->
+								<div class="d-flex justify-content-between align-items-baseline mt-1">
+									<div class="lucida-console h6">Research Intern to Prof. Thai Le and Prof. Sarra Alqahtani</div>
+									<span class="trnsf-thin">January 2025 - May 2025</span>
+								</div>
+								<!-- Description -->
+								<div class="mt-2">
+									<ul>
+										<li>Led research on a novel framework for RL safety assurance, combining local and global policy explanations into a unified directed graph abstraction to enable interpretable and structured safety analysis.</li>
+										<li>Applied formal verification with the Storm model checker on the abstracted policy graph and integrated a risk- and uncertainty-guided falsification strategy to explore high-risk or underrepresented states.</li>
+										<li>Developed an ensemble of deep neural network encoders, trained via contrastive learning, to guide the agent toward high-risk and uncertain regions to uncover violations missed by abstraction.</li>
+										<li>Achieved 30% more safety violation detections than baseline methods across three high-stakes domains: Navigation2, Maze (CMDB Mujoco), and a simulated insulin dosing task for Type 1 Diabetes.</li>
+									</ul>
+								</div>
+							</div>							<!-- Iowa State University - Combined -->
+							<div class="academic-block mt-4">
+								<!-- University and Location -->
+								<div class="d-flex justify-content-between align-items-baseline">
+									<h5 class="academic-name">Iowa State University</h5>
+									<span class="trnsf-thin">Ames, IA</span>
+								</div>
+								<!-- Overall Date Range -->
+								<!-- <div class="d-flex justify-content-between align-items-baseline mt-1">
+									<div class="lucida-console h6">Research Assistant</div>
+									<span class="trnsf-thin">August 2024 - May 2025</span>
+								</div> -->
+								
+								<!-- First Position -->
+								<div class="mt-3">
+									<div class="d-flex justify-content-between align-items-baseline">
+										<div class="lucida-console h6">Research Assistant to Prof. Mengdi Huai</div>
+										<span class="trnsf-thin">February 2025 - May 2025</span>
+									</div>
+									<ul class="mt-1">
+										<li>Researched and implemented approximate unlearning methods to reduce toxicity in large language models by removing memorized toxic data subsets, achieving 15% reduction in toxicity metrics.</li>
+										<li>Fine‑tuned multiple LLMs using toxic prompt templates and datasets and evaluated their toxicity reduction post‑unlearning, proving improved ethical model behavior.</li>
+									</ul>
+								</div>
+								
+								<!-- Second Position -->
+								<div class="mt-3">
+									<div class="d-flex justify-content-between align-items-baseline">
+										<div class="lucida-console h6">Research Assistant to Prof. Shana Moothedath</div>
+										<span class="trnsf-thin">August 2024 - December 2024</span>
+									</div>
+									<ul class="mt-1">
+										<li>Developed a fast and sample-efficient approach for multi-task active learning when the amount of data from source tasks and target tasks is limited.</li>
+										<li>Proposed an adaptive sampling-based alternating projected gradient descent (GD) and minimization algorithm that iteratively estimates the relevance of each source task to the target task.</li>
+										<li>Evaluated proposed algorithms on Corrupted MNIST datasets, achieving over 12% greater efficiency compared to baseline multi-task learning approaches.</li>
+									</ul>
+								</div>
+							</div>
+
+							<!-- DePauw University -->
+							<div class="academic-block mt-4">
+								<!-- University and Location -->
+								<div class="d-flex justify-content-between align-items-baseline">
+									<h5 class="academic-name">DePauw University</h5>
+									<span class="trnsf-thin">Greencastle, IN</span>
+								</div>
+								<!-- Title and Date -->
+								<div class="d-flex justify-content-between align-items-baseline mt-1">
+									<div class="lucida-console h6">Research Assistant to Prof. Steven Bogaerts and Prof. Brian Howard</div>
+									<span class="trnsf-thin">March 2022 - August 2022</span>
+								</div>
+								<!-- Description -->
+								<div class="mt-2">
+									<ul>
+										<li>Developed an emotion recognition system using Dynamic Routing for Vision Transformer and Convolutional Neural Networks to recommend music based on human facial expression.</li>
+										<li>Achieved a 9.7% improvement in the performance of the emotion recognition system on the AffectNet dataset, enhancing model accuracy across diverse facial orientations.</li>
+										<li>Integrated the emotion recognition system into a music recommendation platform, demonstrating practical application of AI in enhancing user experience through personalized content suggestions.</li>
+									</ul>
+								</div>
+							</div>
+
+							<!-- FPT Software -->
+							<div class="academic-block mt-4">
+								<!-- University and Location -->
+								<div class="d-flex justify-content-between align-items-baseline">
+									<h5 class="academic-name">FPT Software Company</h5>
+									<span class="trnsf-thin">Richardson, TX</span>
+								</div>
+								<!-- Title and Date -->
+								<div class="d-flex justify-content-between align-items-baseline mt-1">
+									<div class="lucida-console h6">Research Intern to Dr. Thieu Ngoc Vo</div>
+									<span class="trnsf-thin">April 2021 - August 2022</span>
+								</div>
+								<!-- Description -->
+								<div class="mt-2">
+									<ul>
+										<li>Designed and developed a group equivariant version of the PointNet-like Multi-Layer Perceptron for the 3D point cloud objects, contributing to theoretical proving its efficacy as a group-equivariant universal approximator.</li>
+										<li>Implemented the innovative G-PointConv group equivariant Convolutional Neural Network, achieving state-of-the-art performance in 3D point cloud classification tasks (91.77% on the original ModelNet40 dataset; 91.21% on random rotated datasets).</li>
+									</ul>
+								</div>
+							</div>
+						</div>						<!-- Work Experience -->
+						<div class="row mt-4">
+							<h2 class="academic-year-h2">Work Experience</h2>
+
+							<!-- Zotec Partners - AI Engineer -->
+							<div class="academic-block mt-4">
+								<!-- Company and Location -->
+								<div class="d-flex justify-content-between align-items-baseline">
+									<h5 class="academic-name">Zotec Partners Inc</h5>
+									<span class="trnsf-thin">Carmel, IN</span>
+								</div>
+								<!-- Title and Date -->
+								<div class="d-flex justify-content-between align-items-baseline mt-1">
+									<div class="lucida-console h6">AI Engineer Intern</div>
+									<span class="trnsf-thin">June 2025 - August 2025</span>
+								</div>
+								<!-- Description -->
+								<div class="mt-2">
+									<ul>
+										<li>Designed AI Agent using AWS Bedrock and Claude LLMs to automate SQL query optimization, reducing manual database administration tasks by 85% and improving query performance across enterprise systems.</li>
+										<li>Built scalable RAG (Retrieval-Augmented Generation) system indexing 2000+ enterprise database tables to provide context-aware SQL recommendations and automated troubleshooting.</li>
+										<li>Integrated real-time monitoring capabilities to track query performance metrics and automatically suggest optimization strategies based on historical patterns and database usage analytics.</li>
+									</ul>
+								</div>
+							</div>
+
+							<!-- Zotec Partners - Data Science -->
+							<div class="academic-block mt-4">
+								<!-- Company and Location -->
+								<div class="d-flex justify-content-between align-items-baseline">
+									<h5 class="academic-name">Zotec Partners Inc</h5>
+									<span class="trnsf-thin">Carmel, IN</span>
+								</div>
+								<!-- Title and Date -->
+								<div class="d-flex justify-content-between align-items-baseline mt-1">
+									<div class="lucida-console h6">Data Science Intern</div>
+									<span class="trnsf-thin">June 2023 - August 2023</span>
+								</div>
+								<!-- Description -->
+								<div class="mt-2">
+									<ul>
+										<li>Analyzed 3M customer service calls using advanced statistical methods and machine learning techniques to identify patterns, trends, and optimization opportunities in healthcare revenue cycle management.</li>
+										<li>Developed and deployed machine learning models using XGBoost and CatBoost algorithms on AWS SageMaker, achieving 93.11% accuracy in call volume forecasting to optimize staffing and resource allocation.</li>
+										<li>Created automated data pipelines and interactive dashboards to provide real-time insights for business stakeholders, enabling data-driven decision making and improving operational efficiency.</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>				<!-- Projects -->
+				<div class="col-md-8 offset-md-1" id="projectsContent">
+					<div class="container">
+						<div class="row mt-2">
+							<h2 class="academic-year-h2">Personal Projects</h2>							<!-- ChatAgent Project -->
+							<div class="academic-block mt-4">
+								<!-- Project Image -->
+								<div class="row mb-4">									<div class="col-12 text-center">
+										<img src="assets/img/ChatAgent.png" class="img-fluid rounded" alt="ChatAgent Project" style="max-height: 250px; max-width: 500px; width: auto; object-fit: contain;">
+									</div>
+								</div>
+										<!-- Project Name and GitHub Link -->
+								<div class="d-flex align-items-center mb-2">
+									<div class="lucida-console h3 academic-name mb-0 me-3">
+										ChatAgent
+									</div>
+									<a href="https://github.com/AlanLeAI/ChatAgent" class="link-dark" target="_blank">
+										<i class="fab fa-github"></i> GitHub
+									</a>
+								</div>
+										<!-- Technologies -->
+								<div class="academic-rol mb-3">
+									Next.js, React, LangChain, LangGraph, Claude 3.5 Sonnet, IBM Wxflows, Convex, Clerk, Tailwind CSS, TypeScript
+								</div>
+								
+								<!-- Description -->
+								<div class="mt-2">
+									<p class="mb-2">
+										A full-stack AI chatbot built with Next.js that can interact with users in real-time using streaming responses. The agent can execute various tools autonomously and provides a terminal-like interface to display tool operations, making it suitable for a wide range of applications including data retrieval, analysis, and task automation.
+									</p>
+									<ul>
+										<li><strong>Real-Time Streaming Chat Interface:</strong> Implemented Server-Sent Events (SSE) for streaming responses with typing indicators, providing immediate feedback and natural conversation flow using Next.js API Routes and React components.</li>
+										<li><strong>Autonomous Tool Execution Framework:</strong> Integrated LangChain and LangGraph for agent workflow orchestration with Claude 3.5 Sonnet, enabling the AI to autonomously select and execute appropriate tools based on user queries with visual terminal-like display.</li>
+										<li><strong>Multi-Modal Information Retrieval:</strong> Built comprehensive tool suite including Google Books API integration for book search and detailed information retrieval, Wikipedia Search API for encyclopedia content, and YouTube transcript extraction supporting multiple languages.</li>
+										<li><strong>Enterprise-Grade Authentication & Data Management:</strong> Implemented Clerk authentication system with Convex database for persistent chat history, user management, and secure data handling across multi-turn conversations with context preservation.</li>
+										<li><strong>Advanced Customer Data Analytics:</strong> Developed customer information retrieval system with access to names, addresses, order histories, shipping tracking, and comments data including user engagement metrics and post analytics.</li>
+									</ul>
+								</div>
+							</div>							<!-- SQLGenius Project -->
+							<div class="academic-block mt-4">
+								<!-- Project Image -->
+								<div class="row mb-4">									<div class="col-12 text-center">
+										<img src="assets/img/text2SQL.jpg" class="img-fluid rounded" alt="SQLGenius Project" style="max-height: 250px; max-width: 500px; width: auto; object-fit: contain;">
+									</div>
+								</div>
+										<!-- Project Name and GitHub Link -->
+								<div class="d-flex align-items-center mb-2">
+									<div class="lucida-console h3 academic-name mb-0 me-3">
+										SQLGenius
+									</div>
+									<a href="https://github.com/AlanLeAI/SQLGenius" class="link-dark" target="_blank">
+										<i class="fab fa-github"></i> GitHub
+									</a>
+								</div>
+								
+								<!-- Technologies -->
+								<div class="academic-rol mb-3">
+									Python, Flask, OpenAI API, SQLite
+								</div>
+								
+								<!-- Description -->
+								<div class="mt-2">
+									<p class="mb-2">
+										SQL Query Generator Using Large Language Model. Through a user-friendly web application, users input database schemas, feature specifications, and requirements in natural language. SQLGenius will generate the SQL query for developers and non-technical users to get insights from data.
+									</p>
+									<ul>
+										<li><strong>Efficient Database Schema Management:</strong> Users can define and edit database schema by interacting with the UI or uploading CSV files containing the data, streamlining the schema creation process.</li>
+										<li><strong>Database Schema Visualization:</strong> Provides visual representation of the input database schema including table structures and column relationships for better understanding and validation.</li>
+										<li><strong>Natural Language SQL Generation:</strong> Converts natural language requirements into SQLite code by gathering information from database schema and user specifications, bridging the gap between technical and non-technical users.</li>
+										<li><strong>Automated Query Creation:</strong> Significantly accelerates query development process, offering an efficient and accessible solution that revolutionizes database interaction for both developers and non-technical users.</li>
+									</ul>
+								</div>
+							</div>
+
+							<!-- MovieNet Project -->
+							<div class="academic-block mt-4">
+								<!-- Project Image -->
+								<div class="row mb-4">
+									<div class="col-12 text-center">
+										<img src="assets/img/movienet.png" class="img-fluid rounded" alt="MovieNet Project" style="max-height: 250px; max-width: 500px; width: auto; object-fit: contain;">
+									</div>
+								</div>
+										<!-- Project Name and GitHub Link -->
+								<div class="d-flex align-items-center mb-2">
+									<div class="lucida-console h3 academic-name mb-0 me-3">
+										MovieNet
+									</div>
+									<a href="https://github.com/AlanLeAI/MovieNet" class="link-dark" target="_blank">
+										<i class="fab fa-github"></i> GitHub
+									</a>
+								</div>
+								
+								<!-- Technologies -->
+								<div class="academic-rol mb-3">
+									React.js, Node.js, Express.js, Socket.io, Firebase, PostgreSQL, Bootstrap CSS
+								</div>
+								
+								<!-- Description -->
+								<div class="mt-2">
+									<p class="mb-2">
+										A next-generation movie streaming platform offering a feature-rich viewing experience, equipped with real-time interactive capabilities for movie enthusiasts and cinephiles.
+									</p>
+									<ul>
+										<li><strong>Secure User Authentication:</strong> Implemented seamless sign-in using Google and traditional email/password methods with Firebase integration, ensuring secure data handling and smooth user access.</li>
+										<li><strong>Extensive Movie Library:</strong> Built comprehensive movie database integration with The Movie Database (TMDB) API, enabling users to explore vast collections and stream both classic favorites and new releases.</li>
+										<li><strong>Real-Time Commenting System:</strong> Developed community-driven commenting functionality using Socket.io that updates in real-time, allowing users to share thoughts and insights on scenes as they unfold during viewing.</li>
+										<li><strong>Personalized Recommendations:</strong> Created intelligent recommendation engine that learns user viewing habits and preferences to provide tailored movie suggestions, enhancing content discovery.</li>
+										<li><strong>High-Quality Streaming:</strong> Implemented adaptive streaming technology that automatically adjusts video quality based on internet speed, ensuring optimal viewing experience across different connection types.</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<!-- Photos -->
+				<!-- <div class="col-md-8 offset-md-1 mb-5" id="photosContent">
+					<h2 class="section-title language" 
+						data-en="Photos" 
+						data-es="Fotos">
+					</h2>
+					<p class="language" 
+						data-en="Here you can find some of my photos." 
+						data-es="Aquí puedes encontrar algunas de mis fotos.">
+					</p>
+				</div> -->
+
+
+			</div>
+		</div>
+
+
+		<!-- Scripts -->		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/js/bootstrap.bundle.min.js" integrity="sha384-pprn3073KE6tl6bjs2QrFaJGz5/SUsLqktiwsUTF55Jfv3qYSDhgCecCxMW52nD2" crossorigin="anonymous"></script>
+		<script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+		<script src="assets/js/main.js"></script>
+	</body>
+
+</html>
